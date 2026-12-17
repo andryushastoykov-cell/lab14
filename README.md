@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Лаба 14: Анализ табличных данных с Pandas
 
 стойков 
@@ -8,3 +9,6 @@
 ## Как запустить
 pip install -r requirements.txt
 python main.py   # на Ubuntu: python3 main.py
+=======
+# lab14
+>>>>>>> 4c084537724ba2030d2f11978c48e740622f80e5
